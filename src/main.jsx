@@ -297,6 +297,44 @@ function App() {
         </div>
       </section>
 
+      {/* Bonuses */}
+      <section className="section bonuses-section">
+        <div className="container">
+          <div className="section-header">
+            <span className="section-tag">Free Bonuses</span>
+            <h2>Everything You Get With RankReply</h2>
+            <p className="section-intro">Join today and get these exclusive bonuses — free with your subscription</p>
+          </div>
+          <div className="bonuses-grid">
+            <div className="bonus-card">
+              <div className="bonus-badge">$97 VALUE</div>
+              <div className="bonus-icon">📍</div>
+              <h3>Google Business Profile Optimization Guide</h3>
+              <p>The exact checklist we use to optimize GMB profiles for maximum local search visibility. Includes category selection, photo strategy, and posting schedule.</p>
+            </div>
+            <div className="bonus-card">
+              <div className="bonus-badge">$67 VALUE</div>
+              <div className="bonus-icon">💬</div>
+              <h3>Review Reply Swipe File</h3>
+              <p>50 proven reply templates for every scenario — 5-star praise, 3-star mixed, 1-star complaints, and competitor mentions. Just customize and send.</p>
+            </div>
+            <div className="bonus-card">
+              <div className="bonus-badge">$47 VALUE</div>
+              <div className="bonus-icon">📊</div>
+              <h3>Monthly SEO Report Template</h3>
+              <p>White-label report template to show clients exactly how review replies are improving their local SEO. Perfect for agencies.</p>
+            </div>
+          </div>
+          <div className="bonuses-total">
+            <div className="total-box">
+              <span className="total-label">Total Bonus Value:</span>
+              <span className="total-value">$211</span>
+              <span className="total-free">FREE with your subscription</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Testimonial */}
       <section className="section testimonial-section">
         <div className="container">
